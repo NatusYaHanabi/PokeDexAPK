@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "1.2.0",
-  "bundledDatabaseVersion": 34,
-  "releaseNotes": "新增技能图鉴：分页搜索、属性/分类/世代三维筛选，详情页含可习得宝可梦与招式机器；特性/道具/技能详情页视觉与信息密度对齐宝可梦图鉴设计；修复精灵图因镜像异常响应导致的永久空白；修复技能描述出现占位文案的问题；补齐 71 个技能简中名与洗翠 24 个技能的中文说明；内置数据库更新至 34。",
+  "latestVersionCode": 6,
+  "latestVersionName": "1.3.0",
+  "bundledDatabaseVersion": 37,
+  "releaseNotes": "进化链支持大分支环形/网格布局；补全地区形态、DLC 家族、洗翠形态及同物种多形态的进化链展示，修复老版本提前出现后续形态的问题；Champions 数据更新至 M-7；内置数据库更新至 37。",
   "downloads": {
-    "github": "https://github.com/NatusYaHanabi/PokeDexAPK/releases/tag/v1.2.0",
-    "gitee": "https://gitee.com/natsuya/poke-dex-apk/releases/tag/v1.2.0"
+    "github": "https://github.com/NatusYaHanabi/PokeDexAPK/releases/tag/v1.3.0",
+    "gitee": "https://gitee.com/natsuya/poke-dex-apk/releases/tag/v1.3.0"
   }
 }
