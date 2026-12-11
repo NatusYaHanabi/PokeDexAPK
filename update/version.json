@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 7,
-  "latestVersionName": "1.4.0",
-  "bundledDatabaseVersion": 38,
-  "releaseNotes": "上游数据库更新至 2026-12-03（DB 38）：新增《宝可梦传说 Z-A》学习表与图鉴文本，补全大量招式、特性、道具和物种描述及中文名称；Champions 数据更新至 M-9，补齐 M-8/M-9 赛季数据；同时修正部分进化条件与基础数值。",
+  "latestVersionCode": 8,
+  "latestVersionName": "1.4.1",
+  "bundledDatabaseVersion": 39,
+  "releaseNotes": "修复 Champions M-9 赛季配招、道具、特性、性格数据混入历史快照的问题，当前赛季数据现在与 pokechamdb 一致；内置数据库更新至 39。",
   "downloads": {
-    "github": "https://github.com/NatusYaHanabi/PokeDexAPK/releases/tag/v1.4.0",
-    "gitee": "https://gitee.com/natsuya/poke-dex-apk/releases/tag/v1.4.0"
+    "github": "https://github.com/NatusYaHanabi/PokeDexAPK/releases/tag/v1.4.1",
+    "gitee": "https://gitee.com/natsuya/poke-dex-apk/releases/tag/v1.4.1"
   }
 }
