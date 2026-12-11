@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 8,
-  "latestVersionName": "1.4.1",
+  "latestVersionCode": 9,
+  "latestVersionName": "1.4.2",
   "bundledDatabaseVersion": 39,
-  "releaseNotes": "修复 Champions M-9 赛季配招、道具、特性、性格数据混入历史快照的问题，当前赛季数据现在与 pokechamdb 一致；内置数据库更新至 39。",
+  "releaseNotes": "修复精灵图下载：更换失效的 GitHub 加速镜像，新增 jsDelivr 与代理环境优先直连，修复镜像返回 HTML 后缩略图永久无法加载的问题；Champions 页队友与道具图标现在与其他页面共用并发竞速与本地缓存。",
   "downloads": {
-    "github": "https://github.com/NatusYaHanabi/PokeDexAPK/releases/tag/v1.4.1",
-    "gitee": "https://gitee.com/natsuya/poke-dex-apk/releases/tag/v1.4.1"
+    "github": "https://github.com/NatusYaHanabi/PokeDexAPK/releases/tag/v1.4.2",
+    "gitee": "https://gitee.com/natsuya/poke-dex-apk/releases/tag/v1.4.2"
   }
 }
